@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lucru-cu-fisiere/lucru-cu-fisiere.vcxproj" Id="f530ecec-3abe-425f-ae74-ba3b528d554c" />
+</Solution>

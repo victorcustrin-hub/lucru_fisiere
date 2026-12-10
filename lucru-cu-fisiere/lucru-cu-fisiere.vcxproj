@@ -143,8 +143,13 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="algoritmi.h" />
+    <ClInclude Include="exercitii_fisiere1.h" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="ex1_1.in" />
+    <None Include="ex1_2.in" />
+    <None Include="ex1_3.in" />
+    <None Include="ex1_4.in" />
     <None Include="numere.in" />
     <None Include="numere.txt" />
     <None Include="perechi.txt" />

@@ -23,6 +23,9 @@
     <ClInclude Include="algoritmi.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="exercitii_fisiere1.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="numere.in">
@@ -32,6 +35,18 @@
       <Filter>Resource Files</Filter>
     </None>
     <None Include="perechi.txt">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="ex1_1.in">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="ex1_2.in">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="ex1_3.in">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="ex1_4.in">
       <Filter>Resource Files</Filter>
     </None>
   </ItemGroup>

@@ -4,6 +4,6 @@ using namespace std;
 
 int main()
 {
-    solutie1_4();
+    solutie1_5();
     return 0;
 }

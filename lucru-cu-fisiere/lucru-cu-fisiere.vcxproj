@@ -150,6 +150,7 @@
     <None Include="ex1_2.in" />
     <None Include="ex1_3.in" />
     <None Include="ex1_4.in" />
+    <None Include="ex1_5.in" />
     <None Include="numere.in" />
     <None Include="numere.txt" />
     <None Include="perechi.txt" />

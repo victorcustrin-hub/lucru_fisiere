@@ -112,3 +112,36 @@ int div_comun(const char* fisier) {
 void solutie1_4() {
 	cout << div_comun("ex1_4.in");
 }
+//
+
+//1.5
+void nr_par_max(const char* fisier) {
+	ifstream f(fisier);
+	int n, x, max;
+	bool vf = 0;
+
+	f >> n;
+	for (int i = 0;i < n;i++) {
+		f >> x;
+		if (x % 2 == 0) {
+			if (!vf) {
+				max = x;
+				vf = 1;
+			}
+			else if (x > max) {
+				max = x;
+			}
+		}
+	}
+
+	if (vf) {
+		cout << max;
+	}
+	else {
+		cout << "NU EXISTA" << endl;
+	}
+}
+
+void solutie1_5() {
+	nr_par_max("ex1_5.in");
+}

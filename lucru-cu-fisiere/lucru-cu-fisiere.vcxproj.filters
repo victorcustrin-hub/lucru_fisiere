@@ -49,5 +49,8 @@
     <None Include="ex1_4.in">
       <Filter>Resource Files</Filter>
     </None>
+    <None Include="ex1_5.in">
+      <Filter>Resource Files</Filter>
+    </None>
   </ItemGroup>
 </Project>

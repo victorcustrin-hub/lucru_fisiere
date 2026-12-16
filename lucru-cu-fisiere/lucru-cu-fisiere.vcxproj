@@ -163,6 +163,8 @@
     <None Include="perechi.txt" />
     <None Include="rezultat.out" />
     <None Include="rezultat2.out" />
+    <None Include="rezultat3_4.out" />
+    <None Include="rezultat3_5.out" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="ex2_1.txt" />
@@ -173,6 +175,8 @@
     <Text Include="ex3_1.txt" />
     <Text Include="ex3_2.txt" />
     <Text Include="ex3_3.txt" />
+    <Text Include="ex3_4.txt" />
+    <Text Include="ex3_5.txt" />
     <Text Include="ex4_1.txt" />
     <Text Include="ex4_2.txt" />
     <Text Include="ex4_3.txt" />
@@ -185,6 +189,8 @@
     <Text Include="ex7_1.txt" />
     <Text Include="ex7_2.txt" />
     <Text Include="ex7_3.txt" />
+    <Text Include="ex8_1.txt" />
+    <Text Include="ex8_2.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

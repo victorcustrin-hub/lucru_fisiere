@@ -72,10 +72,66 @@ void palindroamele(const char* fisier_in, const char* fisier_out) {
 }
 
 void solutie3_3() {
-    palindroamele("numere.in", "rezultat3_3.out");
+    palindroamele("ex3_3.txt", "rezultat3_3.out");
 }
 //
 
 //3.4
+void nr_in_fata(const char* fisier_in, const char* fisier_out) {
+    ifstream f(fisier_in);
+    ofstream g(fisier_out);
+    int x, ct = 0;
+
+    while (f >> x) {
+        ct++;
+    }
+    g << ct << endl;
+
+    ifstream f2(fisier_in);
+    while (f2 >> x) {
+        g << x << " ";
+    }
+
+}
+
+void solutie3_4() {
+    nr_in_fata("ex3_4.txt", "rezultat3_4.out");
+}
+//
 
 //3.5
+void pare_impare(const char* fisier_in, const char* fisier_out) {
+    ifstream f(fisier_in);
+    ofstream g(fisier_out);
+    int x = 0;
+    bool vf_par = 0;
+
+    while (f >> x) {
+        if (x % 2 == 0) {
+            g << x << " ";
+            vf_par = 1;
+        }
+    }
+    if (!vf_par) {
+        g << "NU EXISTA";
+    }
+    g << endl;
+
+    ifstream f2(fisier_in);
+
+    bool vf_imp = 0;
+    while (f2 >> x) {
+        if (x % 2 != 0) {
+            g << x << " ";
+            vf_imp = 1;
+        }
+    }
+    if (!vf_imp) {
+        g << "NU EXISTA";
+    }
+
+}
+
+void solutie3_5(){
+    pare_impare("ex3_5.txt", "rezultat3_5.out");
+}

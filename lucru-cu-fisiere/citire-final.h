@@ -104,26 +104,32 @@ void solutie2_4() {
 }
 //
 
-//2.5 ??
-int ct_ultima_valoare(const char* fisier) {
-    ifstream f1(fisier);
-    int x, ultimul = 0;
+//2.5
+int ultima_valoare(const char* fisier) {
+    ifstream f(fisier);
+    int x,ultim = 0;
 
-    while (f1 >> x) {
-        ultimul = x;
+    while (f >> x) {
+        ultim = x;
     }
 
-    ifstream f2(fisier);
-    int ct = 0;
+    return x;
+}
 
-    while (f2 >> x) {
-        if (x == ultimul) {
+int ct_ultima_valoare(const char* fisier) {
+    ifstream f(fisier);
+    int ultim = ultima_valoare(fisier);
+    int x, ct = 0;
+
+    while (f >> x) {
+        if (x == ultim) {
             ct++;
         }
     }
 
     return ct;
 }
+
 
 void solutie2_5() {
     cout << ct_ultima_valoare("ex2_5.txt");

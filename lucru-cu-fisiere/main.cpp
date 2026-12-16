@@ -1,9 +1,8 @@
 #include <iostream>
-#include "extreme.h"
+#include "frecventa.h"
 using namespace std;
 
-int main()
-{
-    solutie7_3();
+int main(){
+    solutie8_2();
     return 0;
 }

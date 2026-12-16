@@ -79,6 +79,12 @@
     <None Include="rezultat2.out">
       <Filter>Resource Files</Filter>
     </None>
+    <None Include="rezultat3_4.out">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="rezultat3_5.out">
+      <Filter>Resource Files</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <Text Include="ex2_1.txt">
@@ -139,6 +145,18 @@
       <Filter>Resource Files</Filter>
     </Text>
     <Text Include="ex7_3.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex3_4.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex3_5.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex8_1.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex8_2.txt">
       <Filter>Resource Files</Filter>
     </Text>
   </ItemGroup>

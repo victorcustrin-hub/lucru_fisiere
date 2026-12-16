@@ -143,7 +143,14 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="algoritmi.h" />
-    <ClInclude Include="exercitii_fisiere1.h" />
+    <ClInclude Include="anterior.h" />
+    <ClInclude Include="citire-final.h" />
+    <ClInclude Include="citire-n.h" />
+    <ClInclude Include="extreme.h" />
+    <ClInclude Include="frecventa.h" />
+    <ClInclude Include="perechi.h" />
+    <ClInclude Include="scriere.h" />
+    <ClInclude Include="secvente.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="ex1_1.in" />
@@ -154,6 +161,30 @@
     <None Include="numere.in" />
     <None Include="numere.txt" />
     <None Include="perechi.txt" />
+    <None Include="rezultat.out" />
+    <None Include="rezultat2.out" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ex2_1.txt" />
+    <Text Include="ex2_2.txt" />
+    <Text Include="ex2_3.txt" />
+    <Text Include="ex2_4.txt" />
+    <Text Include="ex2_5.txt" />
+    <Text Include="ex3_1.txt" />
+    <Text Include="ex3_2.txt" />
+    <Text Include="ex3_3.txt" />
+    <Text Include="ex4_1.txt" />
+    <Text Include="ex4_2.txt" />
+    <Text Include="ex4_3.txt" />
+    <Text Include="ex5_1.txt" />
+    <Text Include="ex5_2.txt" />
+    <Text Include="ex5_3.txt" />
+    <Text Include="ex6_1.txt" />
+    <Text Include="ex6_2.txt" />
+    <Text Include="ex6_3.txt" />
+    <Text Include="ex7_1.txt" />
+    <Text Include="ex7_2.txt" />
+    <Text Include="ex7_3.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

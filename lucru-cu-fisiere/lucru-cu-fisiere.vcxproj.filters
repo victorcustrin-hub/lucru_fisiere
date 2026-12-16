@@ -23,7 +23,28 @@
     <ClInclude Include="algoritmi.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="exercitii_fisiere1.h">
+    <ClInclude Include="citire-n.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="citire-final.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="scriere.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="perechi.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="anterior.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="secvente.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="extreme.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="frecventa.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
@@ -52,5 +73,73 @@
     <None Include="ex1_5.in">
       <Filter>Resource Files</Filter>
     </None>
+    <None Include="rezultat.out">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="rezultat2.out">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ex2_1.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex2_2.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex2_3.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex2_4.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex2_5.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex3_1.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex3_2.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex3_3.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex4_1.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex4_2.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex4_3.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex5_1.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex5_2.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex5_3.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex6_1.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex6_2.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex6_3.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex7_1.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex7_2.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="ex7_3.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
   </ItemGroup>
 </Project>

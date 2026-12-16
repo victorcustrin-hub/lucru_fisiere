@@ -145,3 +145,4 @@ void nr_par_max(const char* fisier) {
 void solutie1_5() {
 	nr_par_max("ex1_5.in");
 }
+//
